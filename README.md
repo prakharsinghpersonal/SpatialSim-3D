@@ -1,0 +1,1 @@
+# SpatialSim-3D\n\n**SpatialSim: 3D/4D Embodied AI Pipeline - Automated 3D data processing pipeline utilizing COLMAP and PyTorch3D.**\n\n## Tech Stack\n- PyTorch3D\n- NeRFs\n- COLMAP\n- Blender\n
